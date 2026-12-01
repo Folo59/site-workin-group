@@ -44,14 +44,8 @@ https://images.unsplash.com/photo-1613392720953-19002a0f661a?auto=format&fit=cro
 https://images.unsplash.com/photo-1769596717694-dc2a0a55e5d3?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger.jpg
 https://images.unsplash.com/photo-1663841365334-06805f34af15?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-c.jpg
 https://assets.mixkit.co/videos/25056/25056-720.mp4 assets/social/src/tmp/mk-25056-720.mp4
-https://assets.mixkit.co/videos/25056/25056-1080.mp4 assets/social/src/tmp/mk-25056-1080.mp4
 https://assets.mixkit.co/videos/45624/45624-720.mp4 assets/social/src/tmp/mk-45624-720.mp4
-https://assets.mixkit.co/videos/45624/45624-1080.mp4 assets/social/src/tmp/mk-45624-1080.mp4
 https://assets.mixkit.co/videos/41398/41398-720.mp4 assets/social/src/tmp/mk-41398-720.mp4
-https://assets.mixkit.co/videos/41398/41398-1080.mp4 assets/social/src/tmp/mk-41398-1080.mp4
 https://assets.mixkit.co/videos/41378/41378-720.mp4 assets/social/src/tmp/mk-41378-720.mp4
-https://assets.mixkit.co/videos/41378/41378-1080.mp4 assets/social/src/tmp/mk-41378-1080.mp4
 https://assets.mixkit.co/videos/34758/34758-720.mp4 assets/social/src/tmp/mk-34758-720.mp4
-https://assets.mixkit.co/videos/34758/34758-1080.mp4 assets/social/src/tmp/mk-34758-1080.mp4
 https://assets.mixkit.co/videos/51685/51685-720.mp4 assets/social/src/tmp/mk-51685-720.mp4
-https://assets.mixkit.co/videos/51685/51685-1080.mp4 assets/social/src/tmp/mk-51685-1080.mp4
