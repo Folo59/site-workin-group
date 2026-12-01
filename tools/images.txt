@@ -41,3 +41,9 @@ https://images.unsplash.com/photo-1662611284229-a493dd36f96e?w=1600&q=85 assets/
 https://images.unsplash.com/photo-1722004961070-498400df0ab9?w=1600&q=85 assets/social/src/qc-charlevoix.jpg
 https://images.unsplash.com/photo-1558567612-559ce068ba31?w=1600&q=85 assets/social/src/qc-vieux-port-patin.jpg
 https://images.unsplash.com/photo-1613392720953-19002a0f661a?auto=format&fit=crop&w=1600&q=85 assets/social/src/arriver-en-hiver.jpg
+https://images.unsplash.com/photo-1750448810671-c16e3500c7de?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger-a.jpg
+https://images.unsplash.com/photo-1783862610559-527081ea5309?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger-b.jpg
+https://images.unsplash.com/photo-1504128668912-f893e6606db6?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger-c.jpg
+https://images.unsplash.com/photo-1658040528782-eca4ba3cd57d?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger-d.jpg
+https://images.unsplash.com/photo-1732565649629-eb4932a1ec09?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger-e.jpg
+https://images.unsplash.com/photo-1652283321082-72bb2b601abd?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger-f.jpg
