@@ -1,3 +1,4 @@
 # date	jobId	titre
 2026-10-23	c781555d-ab3f-4171-a666-ea327e3054ea	Cuisinier H/F au Québec - Immigration incluse
 2026-11-09	1bedd210-525f-42b4-a5ec-7510dd700dbe	Technicien Installateur / Réparateur Gaz propane H/F
+2026-12-01	21b24d14-05d1-406e-9a92-8628035f5d24	Boulanger-tourier H/F à Laval (Québec) - Immigration incluse
