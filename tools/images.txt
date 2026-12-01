@@ -41,3 +41,7 @@ https://images.unsplash.com/photo-1662611284229-a493dd36f96e?w=1600&q=85 assets/
 https://images.unsplash.com/photo-1722004961070-498400df0ab9?w=1600&q=85 assets/social/src/qc-charlevoix.jpg
 https://images.unsplash.com/photo-1558567612-559ce068ba31?w=1600&q=85 assets/social/src/qc-vieux-port-patin.jpg
 https://images.unsplash.com/photo-1613392720953-19002a0f661a?auto=format&fit=crop&w=1600&q=85 assets/social/src/arriver-en-hiver.jpg
+https://images.unsplash.com/photo-1792950065553-eacdba8babdc?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-a.jpg
+https://images.unsplash.com/photo-1776142519748-2b897acaecd7?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-b.jpg
+https://images.unsplash.com/photo-1663841365334-06805f34af15?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-c.jpg
+https://images.unsplash.com/photo-1779517935494-2fa87fd7178c?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-d.jpg
