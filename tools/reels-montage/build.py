@@ -14,6 +14,7 @@ COVER = 1.6     # couverture
 jingle = lambda k: os.path.join(HERE, 'sons', f"{os.environ['SON']}_{k}.wav") if os.environ.get('SON') else os.path.join(HERE, f'jingle_{k}.wav')
 OUTRO = 2.6     # carton final
 GAP = 0.25      # silence entre deux extraits
+PAUSE = 0.5     # silence après la dernière phrase, avant le carton final
 FPS = 30
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -59,7 +60,9 @@ def main(spec_path, outdir):
     starts[1] = COVER
     for i in range(1, len(starts)):
         starts[i] = max(starts[i], starts[i - 1] + 1.0 / FPS)
-    end_speech = max(t, starts[-1] + 0.3)
+    # respiration après la dernière phrase avant le carton final (sinon la musique « coupe » la voix)
+    end_speech = max(t + PAUSE, starts[-1] + 0.3)
+    tail = end_speech - t
     states.append(dict(base, mode='outro')); starts.append(end_speech)
     total = end_speech + OUTRO
     starts.append(total)
@@ -75,7 +78,7 @@ def main(spec_path, outdir):
     for i, (s, e) in enumerate(audio_parts):
         flt.append(f"[0:a]atrim={s}:{e},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={max(e-s-0.06,0)}:d=0.06[a{i}]")
     sil = lambda d, n: f"anullsrc=r=48000:cl=mono,atrim=0:{d}[{n}]"
-    flt.append(sil(COVER, 'sc')); flt.append(sil(OUTRO, 'so')); flt.append(sil(GAP, 'sg'))
+    flt.append(sil(COVER, 'sc')); flt.append(sil(tail + OUTRO + 0.3, 'so')); flt.append(sil(GAP, 'sg'))
     seq = ['[sc]']
     for i in range(len(audio_parts)):
         if i:
