@@ -11,3 +11,6 @@
 
 /assets/social/reels/*
   X-Robots-Tag: noindex
+
+/assets/social/carrousels/*
+  X-Robots-Tag: noindex

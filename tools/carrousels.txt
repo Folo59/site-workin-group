@@ -1,0 +1,6 @@
+# Carrousels d'avis regroupés par métier (Instagram : carrousel de vidéos 4:5 ; une diapo = un passage de Reel).
+# Fichiers : https://workin-group.com/assets/social/carrousels/<dossier>/<NN>.mp4 ; 00.jpg = couverture, 99.jpg = carton final.
+# Format : dossier | titre (couverture) | diapos (n° Reel source : passage) | à vérifier
+opticiennes | Opticienne au Québec : elles racontent | 00 couverture ; 01 Lolita, clinique (Reel 06) ; 02 Justine, employeur (Reel 26) ; 03 Justine, équivalence (Reel 44) ; 04 Lolita, recommande (Reel 06) ; 05 Justine, « n'hésitez pas » (Reel 03) ; 99 carton | -
+mecaniciens | Mécanicien au Québec : ils racontent | 00 couverture ; 01 Romain, accueil (Reel 66) ; 02 mécanicien poids lourd, formation (Reel 61) ; 03 mécanicien poids lourd, différences (Reel 61) ; 04 Romain, vie au Saguenay (Reel 67) ; 99 carton | Accord de diffusion du mécanicien poids lourd à reconfirmer (comme le Reel 61)
+cuisine | Cuisinière au Québec : son parcours | 00 couverture ; 01 pourquoi partir (Reel 16) ; 02 trois mois avant le départ (Reel 07) ; 03 Workin m'a aidée (Reel 08) ; 04 installation (Reel 32) ; 05 à ceux qui hésitent (Reel 39) ; 99 carton | -
