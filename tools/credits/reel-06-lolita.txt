@@ -1,0 +1,9 @@
+Reel 06 (01-03-lolita-best-of), fond vidéo ajouté le 02/12/2026 (vidéos libres de droits Pexels, licence gratuite, sans attribution obligatoire) :
+- 0-5,8 s (« une super clinique ») : https://www.pexels.com/video/optometrist-conducting-eye-exam-using-phoropter-39995341/
+- 5-13 s (« les patients aussi ») : https://www.pexels.com/video/a-person-cleaning-eyeglasses-5241174/
+- 12,2-18,8 s (« reconnaissance envers les opticiens ») : https://www.pexels.com/video/eyeglasses-on-the-shelves-5241100/
+- 18-26 s (« les gens sont moins stressés ») : https://www.pexels.com/video/pedestrians-crossing-the-street-in-downtown-montreal-12144112/
+- 25,2-33,6 s (« les entrevues ») : https://www.pexels.com/video/person-doing-eye-examination-5241187/
+- 32,8-43,8 s (question de Loïc) : https://www.pexels.com/video/view-of-old-montreal-under-a-clear-blue-sky-12588841/
+- 43-55,8 s (« je recommande ») : https://www.pexels.com/video/aerial-view-of-montreal-in-fall-colors-34610421/
+Couverture : plan 39995341 à 3 s. Script : tools/reels-montage/fond_temoignage.py
