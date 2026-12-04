@@ -43,3 +43,8 @@ https://images.unsplash.com/photo-1558567612-559ce068ba31?w=1600&q=85 assets/soc
 https://images.unsplash.com/photo-1613392720953-19002a0f661a?auto=format&fit=crop&w=1600&q=85 assets/social/src/arriver-en-hiver.jpg
 https://images.unsplash.com/photo-1769596717694-dc2a0a55e5d3?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger.jpg
 https://images.unsplash.com/photo-1663841365334-06805f34af15?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-c.jpg
+https://images.pexels.com/photos/35403694/pexels-photo-35403694.jpeg?auto=compress&cs=tinysrgb&w=2400 assets/social/src/_tmp/px-35403694.jpg
+https://images.pexels.com/photos/6383022/pexels-photo-6383022.jpeg?auto=compress&cs=tinysrgb&w=2400 assets/social/src/_tmp/px-6383022.jpg
+https://images.pexels.com/photos/32192/pexels-photo-32192.jpeg?auto=compress&cs=tinysrgb&w=2400 assets/social/src/_tmp/px-32192.jpg
+https://images.pexels.com/photos/3228747/pexels-photo-3228747.jpeg?auto=compress&cs=tinysrgb&w=2400 assets/social/src/_tmp/px-3228747.jpg
+https://images.pexels.com/photos/3756513/pexels-photo-3756513.jpeg?auto=compress&cs=tinysrgb&w=2400 assets/social/src/_tmp/px-3756513.jpg
