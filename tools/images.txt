@@ -43,3 +43,4 @@ https://images.unsplash.com/photo-1558567612-559ce068ba31?w=1600&q=85 assets/soc
 https://images.unsplash.com/photo-1613392720953-19002a0f661a?auto=format&fit=crop&w=1600&q=85 assets/social/src/arriver-en-hiver.jpg
 https://images.unsplash.com/photo-1769596717694-dc2a0a55e5d3?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger.jpg
 https://images.unsplash.com/photo-1663841365334-06805f34af15?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-c.jpg
+https://images.unsplash.com/photo-1758520144427-ddb02ac74e9d?auto=format&fit=crop&w=1600&q=85 assets/social/src/cv-entrevue-b.jpg
