@@ -17,7 +17,8 @@ body{font-family:'Poppins','Noto Color Emoji',sans-serif;color:#fff;position:rel
 .sig{margin-top:44px;display:flex;align-items:center;gap:18px;font-weight:700;font-size:34px;color:#ff8db1}
 .sig:before{content:'';width:60px;height:5px;border-radius:3px;background:#ff578e}
 .head{position:absolute;top:0;left:0;right:0}
-.logo{position:absolute;left:0;bottom:0;height:46px;opacity:.95}
+.logo{position:absolute;left:0;bottom:0;height:120px;opacity:.97}
+.c45 .logo{top:0;bottom:auto;height:105px}
 /* couverture */
 .cov .q{font-weight:700;font-size:92px;line-height:1.1;letter-spacing:-2px;color:#fff;margin-top:50px;text-shadow:0 2px 22px rgba(15,12,45,.55)}
 .cov .q b{color:#ff578e}
@@ -33,7 +34,7 @@ window.render=function(d){
     h=`<div class="wrap cov${d.h==1350?' c45':''}" style="${d.h==1350?'top:70px;bottom:70px;right:80px':''}"><div class="mid"><div>
       <div class="oq">“</div><span class="tag">TÉMOIGNAGE</span>
       <div class="who">${E(d.who)}</div><div class="whosub">${E(d.whosub)}</div>
-      <div class="q">${E(d.q).replace(/&lt;(\/?b)>/g,"<$1>")}</div></div></div>${d.h==1350?'':logo}</div>`;
+      <div class="q">${E(d.q).replace(/&lt;(\/?b)>/g,"<$1>")}</div></div></div>${logo}</div>`;
   } else {
     const n=d.text.length, cls=n>150?'xs':n>110?'s':'';
     h=`<div class="wrap"><div class="head"><span class="tag">TÉMOIGNAGE</span></div>
