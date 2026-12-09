@@ -1,4 +1,4 @@
-name: Transcription (temporaire 28)
+name: Transcription (temporaire 30)
 on:
   push:
     branches: [transcription-tmp27]
@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      matrix: { n: [2] }
+      matrix: { n: [4] }
     steps:
       - uses: actions/checkout@v4
         with: { ref: transcription-tmp27 }
