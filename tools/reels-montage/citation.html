@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
+body{font-family:'Poppins','Noto Color Emoji',sans-serif;color:#fff;position:relative}
+.emo{font-family:'Noto Color Emoji'}
+/* zone sûre Instagram : haut 250, bas 480, droite 150 */
+.wrap{position:absolute;left:80px;right:150px;top:250px;bottom:480px}
+.tag{display:inline-flex;align-items:center;height:63px;padding:0 33px;border-radius:40px;font-weight:700;font-size:27px;letter-spacing:4.5px;background:#e7336d;color:#fff}
+.who{font-weight:700;font-size:40px;margin-top:26px;line-height:1.2}
+.whosub{font-size:30px;margin-top:4px;color:#e2defa}
+.mid{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+.oq{font-family:Georgia,'DejaVu Serif',serif;font-weight:700;font-size:250px;line-height:.62;color:#ff578e;height:130px}
+.qt{font-weight:600;font-size:62px;line-height:1.3;letter-spacing:-.5px;text-shadow:0 2px 18px rgba(20,16,60,.45)}
+.qt.s{font-size:56px}
+.qt.xs{font-size:50px}
+.sig{margin-top:44px;display:flex;align-items:center;gap:18px;font-weight:700;font-size:34px;color:#ff8db1}
+.sig:before{content:'';width:60px;height:5px;border-radius:3px;background:#ff578e}
+.head{position:absolute;top:0;left:0;right:0}
+.logo{position:absolute;left:0;bottom:0;height:46px;opacity:.95}
+/* couverture */
+.cov .q{font-weight:700;font-size:92px;line-height:1.1;letter-spacing:-2px;color:#fff;margin-top:50px;text-shadow:0 2px 22px rgba(15,12,45,.55)}
+.cov .q b{color:#ff578e}
+.cov .oq{margin-bottom:10px}
+.c45 .q{font-size:80px;margin-top:40px}.c45 .oq{font-size:200px;height:100px}
+</style></head><body><div id="root"></div>
+<script>
+const E=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/ ([:;?!»])/g,' $1').replace(/« /g,'« ');
+window.render=function(d){
+  let h='';
+  const logo=`<img class="logo" src="${d.logo}">`;
+  if(d.mode==='cover'){
+    h=`<div class="wrap cov${d.h==1350?' c45':''}" style="${d.h==1350?'top:70px;bottom:70px;right:80px':''}"><div class="mid"><div>
+      <div class="oq">“</div><span class="tag">TÉMOIGNAGE</span>
+      <div class="who">${E(d.who)}</div><div class="whosub">${E(d.whosub)}</div>
+      <div class="q">${E(d.q).replace(/&lt;(\/?b)>/g,"<$1>")}</div></div></div>${d.h==1350?'':logo}</div>`;
+  } else {
+    const n=d.text.length, cls=n>150?'xs':n>110?'s':'';
+    h=`<div class="wrap"><div class="head"><span class="tag">TÉMOIGNAGE</span></div>
+      <div class="mid"><div class="oq">“</div><div class="qt ${cls}">${E(d.text)}</div>
+      <div class="sig">${E(d.sig)}</div></div>${logo}</div>`;
+  }
+  document.getElementById('root').innerHTML=h;
+};
+</script></body></html>
