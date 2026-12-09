@@ -18,7 +18,7 @@ import paysage
 paysage.SHADE = '0x17133d@0.52'
 
 FPS, COVER, OUTRO = 30, 1.6, 2.6
-GAP, CARD_GAP, PAUSE, FADE = 0.25, 0.55, 0.6, 0.22
+GAP, CARD_GAP, PAUSE, FADE = 0.25, 0.35, 0.6, 0.22
 LOGO = os.path.join(HERE, '..', '..', 'assets', 'social', 'logo', 'workin-group-blanc.png')
 
 
@@ -47,15 +47,30 @@ def main(spec, outdir):
     logo = 'file://' + os.path.abspath(LOGO)
     # chronologie
     t, parts, shows = COVER, [], []
-    for ci, c in enumerate(sp['cards']):
-        if ci:
-            t += CARD_GAP
-        t0 = t
-        for k, (s, e) in enumerate(c['clips']):
-            if k:
-                t += GAP
-            parts.append((s, e, t)); t += e - s
-        shows.append((t0, t))
+    if 'clips' in sp:
+        # forme longue : extraits suivis, chaque extrait découpé en plusieurs citations
+        # clips = [{"s", "e", "cards": [[instant source où la citation apparaît, texte], ...]}]
+        cards = []
+        for ci, c in enumerate(sp['clips']):
+            if ci:
+                t += CARD_GAP
+            off = t - c['s']
+            parts.append((c['s'], c['e'], t))
+            for k, (at, txt) in enumerate(c['cards']):
+                cards.append(dict(text=txt, t=t if k == 0 else at + off))
+            t += c['e'] - c['s']
+        sp['cards'] = cards
+        shows = [(c['t'], None) for c in cards]
+    else:
+        for ci, c in enumerate(sp['cards']):
+            if ci:
+                t += CARD_GAP
+            t0 = t
+            for k, (s, e) in enumerate(c['clips']):
+                if k:
+                    t += GAP
+                parts.append((s, e, t)); t += e - s
+            shows.append((t0, t))
     end_speech = t + PAUSE
     # bornes d'affichage : chaque carte reste jusqu'au début de la suivante
     disp = []
@@ -75,25 +90,32 @@ def main(spec, outdir):
     # vidéo principale : fond + calques
     ins, flt = background(sp['fonds'], end_speech)
     n = len(sp['fonds'])
-    ovl = [('cover.png', 0, COVER)] + [(f'c{i:02d}.png', a, b) for i, (a, b) in enumerate(disp)]
-    last = 'bg'
-    for k, (f, a, b) in enumerate(ovl):
-        ins += ['-loop', '1', '-framerate', str(FPS), '-t', f'{end_speech:.3f}', '-i', os.path.join(tmp, f)]
-        idx = n + k
-        fi = '' if k == 0 else f',fade=t=in:st={a:.3f}:d={FADE}:alpha=1'
-        fo = f',fade=t=out:st={b - FADE:.3f}:d={FADE}:alpha=1' if k < len(ovl) - 1 else ''
-        flt.append(f'[{idx}:v]format=rgba{fi}{fo}[o{k}]')
-        flt.append(f"[{last}][o{k}]overlay=0:0:enable='between(t,{max(a - 0.01, 0):.3f},{b + 0.01:.3f})'[v{k}]")
-        last = f'v{k}'
-    flt.append(f'[{last}]format=yuv420p[vout]')
     enc = ['-c:v', 'libx264', '-profile:v', 'high', '-crf', '21', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', str(FPS)]
-    main_mp4 = os.path.join(tmp, 'main.mp4')
-    run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(flt), '-map', '[vout]', '-t', f'{end_speech:.3f}', *enc, main_mp4 + '.tmp.mp4'])
-    os.replace(main_mp4 + '.tmp.mp4', main_mp4)
+    # 1) fond seul (une fois), 2) un fichier par citation (fond + calque en fondu), 3) concaténation sans réencodage
+    bg_mp4 = os.path.join(tmp, 'bg.mp4')
+    flt.append('[bg]format=yuv420p[vout]')
+    run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(flt), '-map', '[vout]', '-t', f'{end_speech:.3f}',
+         '-c:v', 'libx264', '-crf', '16', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', str(FPS), bg_mp4 + '.tmp.mp4'])
+    os.replace(bg_mp4 + '.tmp.mp4', bg_mp4)
+    ovl = [('cover.png', 0, COVER)] + [(f'c{i:02d}.png', a, b) for i, (a, b) in enumerate(disp)]
+    # bornes calées sur les images (évite les décalages au raccord)
+    fr = lambda x: round(x * FPS) / FPS
+    segs = []
+    for k, (f, a, b) in enumerate(ovl):
+        a, b = fr(a), fr(b)
+        d = b - a
+        fi = '' if k == 0 else f',fade=t=in:st=0:d={FADE}:alpha=1'
+        fo = f',fade=t=out:st={d - FADE:.3f}:d={FADE}:alpha=1' if k < len(ovl) - 1 else ''
+        seg = os.path.join(tmp, f'seg{k:03d}.mp4')
+        run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.4f}', '-i', bg_mp4, '-loop', '1', '-framerate', str(FPS), '-i', os.path.join(tmp, f),
+             '-filter_complex', f'[1:v]format=rgba{fi}{fo}[o];[0:v][o]overlay=0:0:shortest=1,format=yuv420p[v]', '-map', '[v]',
+             '-t', f'{d:.4f}', *enc, seg + '.tmp.mp4'])
+        os.replace(seg + '.tmp.mp4', seg)
+        segs.append(seg)
     out_mp4 = os.path.join(tmp, 'outro.mp4')
     run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', os.path.join(tmp, 'outro.png'), '-vf',
          f'format=yuv420p,loop=-1:1,trim=duration={OUTRO}', *enc, out_mp4])
-    open(os.path.join(tmp, 'l.txt'), 'w').write(f"file '{main_mp4}'\nfile '{out_mp4}'\n")
+    open(os.path.join(tmp, 'l.txt'), 'w').write(''.join(f"file '{s}'\n" for s in segs) + f"file '{out_mp4}'\n")
     vid = os.path.join(tmp, 'v.mp4')
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', os.path.join(tmp, 'l.txt'), '-c', 'copy', vid])
     # son : voix + jingles
@@ -103,9 +125,9 @@ def main(spec, outdir):
         f.append(f"[0:a]atrim={s}:{e},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={max(e - s - 0.06, 0)}:d=0.06,"
                  f"adelay={int(at * 1000)}:all=1[a{i}]")
         seq.append(f'[a{i}]')
-    f.append(''.join(seq) + f"amix=inputs={len(seq)}:normalize=0:duration=longest,apad=whole_dur={total},"
+    f.append(''.join(seq) + f"amix=inputs={len(seq)}:normalize=0:duration=longest,apad=whole_dur={total:.3f},"
              f"highpass=f=80,aformat=sample_rates=48000:channel_layouts=mono,loudnorm=I=-15:TP=-1.5:LRA=11[v]")
-    f.append(f"[1:a]volume=0.9[j1];[2:a]volume=0.9,adelay={int(end_speech * 1000)}:all=1[j2];[v][j1][j2]amix=inputs=3:duration=first:normalize=0[m]")
+    f.append(f"[1:a]volume=0.9[j1];[2:a]volume=0.9,adelay={int(end_speech * 1000)}:all=1[j2];[v][j1][j2]amix=inputs=3:duration=longest:normalize=0,apad=whole_dur={total:.3f},atrim=end={total:.3f}[m]")
     wav = os.path.join(tmp, 'a.wav')
     run(['ffmpeg', '-v', 'error', '-y', '-i', sp['src'], '-i', os.path.join(HERE, 'jingle_intro.wav'), '-i', os.path.join(HERE, 'jingle_outro.wav'),
          '-filter_complex', ';'.join(f), '-map', '[m]', '-ar', '48000', '-t', f'{total:.3f}', wav])
