@@ -51,8 +51,10 @@ def main(spec, outdir):
         # forme longue : extraits suivis, chaque extrait découpé en plusieurs citations
         # clips = [{"s", "e", "cards": [[instant source où la citation apparaît, texte], ...]}]
         cards = []
+        # coupe « nette » : extraits bout à bout, sans blanc ni fondu (le bruit de fond reste continu)
+        nette = sp.get('coupe') == 'nette'
         for ci, c in enumerate(sp['clips']):
-            if ci:
+            if ci and not nette:
                 t += CARD_GAP
             off = t - c['s']
             parts.append((c['s'], c['e'], t))
@@ -71,7 +73,7 @@ def main(spec, outdir):
                     t += GAP
                 parts.append((s, e, t)); t += e - s
             shows.append((t0, t))
-    end_speech = t + PAUSE
+    end_speech = t + (0 if sp.get('coupe') == 'nette' else PAUSE)
     # bornes d'affichage : chaque carte reste jusqu'au début de la suivante
     disp = []
     for i, (a, b) in enumerate(shows):
@@ -121,16 +123,31 @@ def main(spec, outdir):
     # son : voix + jingles
     total = end_speech + OUTRO
     f, seq = [], []
-    for i, (s, e, at) in enumerate(parts):
-        f.append(f"[0:a]atrim={s}:{e},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={max(e - s - 0.06, 0)}:d=0.06,"
-                 f"adelay={int(at * 1000)}:all=1[a{i}]")
-        seq.append(f'[a{i}]')
-    f.append(''.join(seq) + f"amix=inputs={len(seq)}:normalize=0:duration=longest,apad=whole_dur={total:.3f},"
-             f"highpass=f=80,aformat=sample_rates=48000:channel_layouts=mono,loudnorm=I=-15:TP=-1.5:LRA=11[v]")
-    f.append(f"[1:a]volume=0.9[j1];[2:a]volume=0.9,adelay={int(end_speech * 1000)}:all=1[j2];[v][j1][j2]amix=inputs=3:duration=longest:normalize=0,apad=whole_dur={total:.3f},atrim=end={total:.3f}[m]")
+    if sp.get('coupe') == 'nette':
+        # blanc de couverture puis extraits collés (micro-fondu de 5 ms contre les clics, inaudible)
+        f.append(f"anullsrc=r=48000:cl=mono,atrim=0:{COVER}[c0]"); seq.append('[c0]')
+        for i, (s, e, at) in enumerate(parts):
+            f.append(f"[0:a]atrim={s}:{e},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,"
+                     f"afade=t=in:d=0.005,afade=t=out:st={e - s - 0.005:.3f}:d=0.005[a{i}]")
+            seq.append(f'[a{i}]')
+        f.append(''.join(seq) + f"concat=n={len(seq)}:v=0:a=1,apad=whole_dur={total:.3f},"
+                 f"highpass=f=80,loudnorm=I=-15:TP=-1.5:LRA=11[v]")
+    else:
+        for i, (s, e, at) in enumerate(parts):
+            f.append(f"[0:a]atrim={s}:{e},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={max(e - s - 0.06, 0)}:d=0.06,"
+                     f"adelay={int(at * 1000)}:all=1[a{i}]")
+            seq.append(f'[a{i}]')
+        f.append(''.join(seq) + f"amix=inputs={len(seq)}:normalize=0:duration=longest,apad=whole_dur={total:.3f},"
+                 f"highpass=f=80,aformat=sample_rates=48000:channel_layouts=mono,loudnorm=I=-15:TP=-1.5:LRA=11[v]")
+    # en deux temps (voix seule, puis musique) : en un seul graphe, loudnorm + amix effaçaient la fin de la voix
+    voix = os.path.join(tmp, 'voix.wav')
+    run(['ffmpeg', '-v', 'error', '-y', '-i', sp['src'], '-filter_complex', ';'.join(f), '-map', '[v]', '-ar', '48000', '-ac', '1',
+         '-t', f'{total:.3f}', voix])
     wav = os.path.join(tmp, 'a.wav')
-    run(['ffmpeg', '-v', 'error', '-y', '-i', sp['src'], '-i', os.path.join(HERE, 'jingle_intro.wav'), '-i', os.path.join(HERE, 'jingle_outro.wav'),
-         '-filter_complex', ';'.join(f), '-map', '[m]', '-ar', '48000', '-t', f'{total:.3f}', wav])
+    run(['ffmpeg', '-v', 'error', '-y', '-i', voix, '-i', os.path.join(HERE, 'jingle_intro.wav'), '-i', os.path.join(HERE, 'jingle_outro.wav'),
+         '-filter_complex', f"[1:a]volume=0.9[j1];[2:a]volume=0.9,adelay={int(end_speech * 1000)}:all=1[j2];"
+                            f"[0:a][j1][j2]amix=inputs=3:duration=first:normalize=0[m]",
+         '-map', '[m]', '-ar', '48000', '-t', f'{total:.3f}', wav])
     mp4 = os.path.join(outdir, sp['id'] + '.mp4')
     run(['ffmpeg', '-v', 'error', '-y', '-i', vid, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k',
          '-t', f'{total:.3f}', '-movflags', '+faststart', mp4 + '.tmp.mp4'])
