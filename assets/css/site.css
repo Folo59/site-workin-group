@@ -1356,3 +1356,7 @@ html, body { overflow-x: clip; }
 .hero--video{padding-top:40px}
 @media (max-width:600px){.hero--video .ytguide__play{padding:0}.hero--video .ytguide__media--hero .vcard__cta{font-size:15px;padding:7px 18px 7px 7px}.hero--video .ytguide__media--hero .vcard__icon{width:40px;height:40px}}
 .ytguide__play{font:inherit}
+
+/* Onglet Communauté Workin (espace privé des candidats) */
+.nav > ul > li > a.nav__commu { color: #6e1a2a; font-weight: 700; }
+.nav > ul > li > a.nav__commu::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #f2b544; margin-right: 7px; vertical-align: 1px; }
