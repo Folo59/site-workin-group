@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      matrix: { n: [11, 12, 13, 14] }
+      matrix: { n: [21, 22, 23, 24, 25] }
     steps:
       - uses: actions/checkout@v4
         with: { ref: transcription-tmp28 }
