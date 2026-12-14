@@ -12,7 +12,7 @@ def fix_clip(src, c, W=None):
     sp=r[int(s0*100):int(e0*100)+1]; thr=max(np.percentile(sp,50)*0.15, 60)
     i0=int(e0*100)
     e=None
-    for i in range(i0-5, i0+60):
+    for i in range(i0-5, i0+120):
         if (r[i:i+6]<thr).all(): e=i/100+0.06; break
     if e is None:
         w=r[i0-5:i0+40]; e=(i0-5+int(np.argmin(w)))/100
