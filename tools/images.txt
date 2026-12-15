@@ -44,3 +44,12 @@ https://images.unsplash.com/photo-1613392720953-19002a0f661a?auto=format&fit=cro
 https://images.unsplash.com/photo-1769596717694-dc2a0a55e5d3?auto=format&fit=crop&w=1600&q=85 assets/social/src/boulanger.jpg
 https://images.unsplash.com/photo-1663841365334-06805f34af15?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-c.jpg
 https://images.unsplash.com/photo-1758520144427-ddb02ac74e9d?auto=format&fit=crop&w=1600&q=85 assets/social/src/cv-entrevue-b.jpg
+https://images.unsplash.com/photo-1519733870-f96bef9bc85f?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat1.jpg
+https://images.unsplash.com/photo-1771351521790-8036140681bc?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat2.jpg
+https://images.unsplash.com/photo-1731576089270-9e806089a40f?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat3.jpg
+https://images.unsplash.com/photo-1541614101331-1a5a3a194e92?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat4.jpg
+https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat5.jpg
+https://images.unsplash.com/photo-1761095596588-e85f6a028894?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat6.jpg
+https://images.unsplash.com/photo-1532635224-cf024e66d122?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat7.jpg
+https://images.unsplash.com/photo-1641536618422-2cf0bbd10014?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat8.jpg
+https://images.unsplash.com/photo-1697898109582-40f15c65f174?auto=format&fit=crop&w=1600&q=85 assets/social/src/tmp-pat9.jpg
