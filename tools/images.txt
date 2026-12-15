@@ -51,3 +51,5 @@ https://unsplash.com/photos/4DXUoY29bnY/download?force=true&w=1400 assets/social
 https://unsplash.com/photos/7409pbFPGjQ/download?force=true&w=1400 assets/social/_tmp-nl2/saguenay.jpg
 https://images.unsplash.com/photo-1607388510015-c632e99da586?fm=jpg&q=80&w=1400 assets/social/_tmp-nl2/foret.jpg
 https://images.unsplash.com/photo-1722004961070-498400df0ab9?fm=jpg&q=80&w=1400 assets/social/_tmp-nl2/charlevoix.jpg
+https://images.unsplash.com/photo-1623039925595-bb30257f6717?fm=jpg&q=80&w=1400 assets/social/_tmp-nl2/erable1.jpg
+https://images.unsplash.com/photo-1601690586707-d5ea34a79687?fm=jpg&q=80&w=1400 assets/social/_tmp-nl2/erable2.jpg
