@@ -46,10 +46,3 @@ https://images.unsplash.com/photo-1663841365334-06805f34af15?auto=format&fit=cro
 https://images.unsplash.com/photo-1758520144427-ddb02ac74e9d?auto=format&fit=crop&w=1600&q=85 assets/social/src/cv-entrevue-b.jpg
 https://images.unsplash.com/photo-1646082192921-272df4780996?auto=format&fit=crop&w=1600&q=85 assets/social/src/patissier-entremets.jpg
 https://images.unsplash.com/photo-1713946598698-0fe798465d4f?auto=format&fit=crop&w=1600&q=85 assets/social/src/bassin-b.jpg
-https://images.pexels.com/photos/9500914/pexels-photo-9500914.jpeg?auto=compress&w=1400 assets/social/_tmp-nl2/baleine.jpg
-https://unsplash.com/photos/4DXUoY29bnY/download?force=true&w=1400 assets/social/_tmp-nl2/lac-fortier.jpg
-https://unsplash.com/photos/7409pbFPGjQ/download?force=true&w=1400 assets/social/_tmp-nl2/saguenay.jpg
-https://images.unsplash.com/photo-1607388510015-c632e99da586?fm=jpg&q=80&w=1400 assets/social/_tmp-nl2/foret.jpg
-https://images.unsplash.com/photo-1722004961070-498400df0ab9?fm=jpg&q=80&w=1400 assets/social/_tmp-nl2/charlevoix.jpg
-https://images.unsplash.com/photo-1623039925595-bb30257f6717?fm=jpg&q=80&w=1400 assets/social/_tmp-nl2/erable1.jpg
-https://images.unsplash.com/photo-1601690586707-d5ea34a79687?fm=jpg&q=80&w=1400 assets/social/_tmp-nl2/erable2.jpg
