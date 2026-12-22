@@ -46,3 +46,9 @@ https://images.unsplash.com/photo-1663841365334-06805f34af15?auto=format&fit=cro
 https://images.unsplash.com/photo-1758520144427-ddb02ac74e9d?auto=format&fit=crop&w=1600&q=85 assets/social/src/cv-entrevue-b.jpg
 https://images.unsplash.com/photo-1646082192921-272df4780996?auto=format&fit=crop&w=1600&q=85 assets/social/src/patissier-entremets.jpg
 https://images.unsplash.com/photo-1713946598698-0fe798465d4f?auto=format&fit=crop&w=1600&q=85 assets/social/src/bassin-b.jpg
+https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur-a.jpg
+https://images.unsplash.com/photo-1698664683348-f9f35b809821?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur-b.jpg
+https://images.unsplash.com/photo-1683470157212-cd4005549fce?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur-c.jpg
+https://images.unsplash.com/photo-1714504904786-b6732390b206?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur-d.jpg
+https://images.unsplash.com/photo-1530312435372-45ec7d3fe7c7?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur-e.jpg
+https://images.unsplash.com/photo-1668140736531-d23950307b3c?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur-f.jpg
