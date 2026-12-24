@@ -25,7 +25,7 @@ def chips(items,bg,fg_label,size=20,mw=178):
 def secteur(t,body):
     return f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;"><tr><td style="text-align:left;border:1px solid #e3e0f2;border-radius:10px;padding:18px 20px;"><p style="text-align:left;margin:0 0 6px;{FONT}font-size:16px;font-weight:700;color:{NAVY};">{t}</p><p style="text-align:left;margin:0;{FONT}font-size:14.5px;line-height:1.6;color:{TXT};">{body}</p></td></tr></table>'
 
-jp_chips=chips([('2 000 places','disponibles, sur un quota de 2 000'),('« Excellentes »','chances d’être invité, selon IRCC'),('18 janvier 2027','semaine de la première ronde de sélection')],'#38326f','#e3e1f3',17,165)
+jp_chips=chips([('2 000 places','disponibles, sur un quota de 2 000'),('« Positif »','Tout est au vert pour l’année 2027'),('18 janvier 2027','semaine de la première ronde de sélection')],'#38326f','#e3e1f3',17,165)
 tarifs=chips([('+3,15 %','hausse générale des tarifs du ministère'),('141 $ → 192 $','exemple cité : évaluation comparative des études'),('01-01-2027','entrée en vigueur des nouveaux tarifs')],LILAS,NAVY,19)
 
 conseils=[
@@ -37,7 +37,7 @@ conseils=[
 ref=''.join(f'<tr><td valign="top" width="42" style="width:42px;padding:0 0 14px;"><img src="{IMG}/etape-{i}.png" width="28" height="28" alt="{i}" style="display:block;width:28px;height:28px;border:0;"></td><td style="text-align:left;padding:3px 0 14px;{FONT}font-size:15px;line-height:1.6;color:{TXT};"><strong style="color:{NAVY};">{a}</strong> {b}</td></tr>' for i,(a,b) in enumerate(conseils,1))
 
 body=f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="x-apple-disable-message-reformatting">
-<title>L’infolettre immigration de vos embauches · Décembre 2026</title>
+<title>L’actualité Workin et d’immigration · Décembre 2026</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
@@ -45,7 +45,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 </style></head>
 <body style="margin:0;padding:0;background:#eeecf6;">
 <!--email_off-->
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Le bassin France Jeunes professionnels 2027 est ouvert. Et ce qui change au 31 décembre et au 1er janvier pour vos dossiers.</div>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Le bassin France Jeunes professionnels 2027 est ouvert. Ce qui change au 31 décembre et au 1er janvier, et nos vœux pour 2027.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eeecf6;"><tr><td align="center" style="padding:16px 8px;">
 <table role="presentation" class="wrap" width="100%" align="center" cellpadding="0" cellspacing="0" style="text-align:left;width:100%;max-width:600px;margin:0 auto;background:#ffffff;border-radius:14px;overflow:hidden;">
 
@@ -66,8 +66,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 </td></tr></table>
 </div></div>
 <div style="height:20px;line-height:20px;font-size:0;border-top:1px solid #443e7e;margin-top:14px;">&nbsp;</div>
-<p style="text-align:left;margin:0 0 6px;{FONT}font-size:22px;line-height:1.25;font-weight:700;color:#ffffff;">L’infolettre immigration de vos embauches</p>
-<p style="text-align:left;margin:0;{FONT}font-size:13.5px;line-height:1.5;color:#d9d6f0;">Le point du Pôle Immigration sur ce qui change pour vos travailleurs étrangers</p>
+<p style="text-align:left;margin:0 0 6px;{FONT}font-size:22px;line-height:1.25;font-weight:700;color:#ffffff;">L’actualité Workin et d’immigration décembre 2026</p>
 
 <div style="height:16px;line-height:16px;font-size:0;">&nbsp;</div>
 <div style="font-size:0;line-height:0;text-align:left;"><div style="display:inline-block;vertical-align:top;margin:0 8px 8px 0;"><table role="presentation" width="116" cellpadding="0" cellspacing="0" style="width:116px;"><tr><td align="center" style="text-align:center;background:{ROSE};border-radius:20px;padding:7px 0;{FONT}font-size:10.5px;letter-spacing:1px;font-weight:700;line-height:1.3;color:#ffffff;white-space:nowrap;">DÉCEMBRE 2026</td></tr></table></div><div style="display:inline-block;vertical-align:top;margin:0 8px 8px 0;"><table role="presentation" width="172" cellpadding="0" cellspacing="0" style="width:172px;"><tr><td align="center" style="text-align:center;border:1px solid #ffffff;border-radius:20px;padding:6px 0;{FONT}font-size:10.5px;letter-spacing:.3px;font-weight:600;line-height:1.3;color:#ffffff;white-space:nowrap;">CRIC R533143 · CIIQ 11929</td></tr></table></div></div>
@@ -77,9 +76,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 
 <!-- INTRO -->
 <tr><td class="px" style="text-align:left;padding:30px 26px 0;">
-{p('Bonjour,')}
-{p('Pour finir l’année sur une bonne nouvelle : le bassin France pour les Jeunes professionnels vient de rouvrir. On vous résume aussi ce qui change au 31 décembre et au 1<sup>er</sup> janvier pour vos dossiers.')}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:6px 0 0;"><tr><td style="text-align:left;background:{LILAS};border-radius:10px;padding:18px 22px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0;"><tr><td style="text-align:left;background:{LILAS};border-radius:10px;padding:18px 22px;">
 <p style="text-align:left;margin:0 0 8px;{FONT}font-size:13px;font-weight:700;color:{NAVY};text-transform:uppercase;letter-spacing:1px;">Au sommaire</p>
 <p style="text-align:left;margin:0;{FONT}font-size:14.5px;line-height:1.8;color:{TXT};">1. Jeunes professionnels : le bassin France 2027 est ouvert<br>2. Une hausse des tarifs du ministère de l’Immigration au 1<sup>er</sup> janvier<br>3. EIMT à bas salaire : Montréal et Laval restent en pause jusqu’au 31 décembre<br>4. Permis fermés au Québec : une mesure qui protège vos employés expire le 31 décembre<br>5. Programme de l’expérience québécoise : pas de nouvelle période de dépôt<br>6. Francisation : un rappel pour vos EIMT si vous avez 25 employés ou plus<br>7. Ce que ça change pour vous d’ici la fin de l’année</p>
 </td></tr></table></td></tr>
@@ -93,23 +90,17 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 <td valign="top" style="padding-left:12px;{FONT}font-size:20px;line-height:1.3;font-weight:700;color:#ffffff;">Jeunes professionnels : le bassin France 2027 est ouvert</td></tr></table>
 <p style="text-align:left;margin:0 0 12px;{FONT}font-size:14.5px;line-height:1.6;color:#e3e1f3;"><strong style="color:#ffffff;">Bonne nouvelle :</strong> après deux mois de fermeture, le bassin France pour la catégorie Jeunes professionnels a rouvert le 14 décembre 2026, pour la saison 2027.</p>
 {jp_chips}
-<p style="text-align:left;margin:0 0 12px;{FONT}font-size:14.5px;line-height:1.6;color:#e3e1f3;">Tout candidat prêt peut créer son profil et le soumettre dès maintenant : nous reprenons sans attendre chaque dossier préparé pendant la fermeture du bassin.</p>
+<p style="text-align:left;margin:0 0 12px;{FONT}font-size:14.5px;line-height:1.6;color:#e3e1f3;">Chaque dossier en attente chez Workin a été ajouté au bassin dès la semaine dernière.</p>
 <p style="text-align:left;margin:0 0 12px;{FONT}font-size:14.5px;line-height:1.6;color:#e3e1f3;"><strong style="color:#ffffff;">Workin vous accompagne à chaque étape :</strong> inscription, offre au Portail des employeurs, montage complet du dossier.</p>
 <div style="height:6px;line-height:6px;font-size:0;">&nbsp;</div>
-{button('Une embauche à prévoir pour 2027 ? Écrivez-nous','mailto:eric%40workin-group.com?subject=Jeune%20professionnel%20-%20saison%202027')}
+{button('Une embauche à prévoir pour 2027 ? Prenez rendez-vous','https://calendly.com/d/dz7s-42t-6vt/appel-strategique-rh-immigration-workin')}
 <p style="text-align:left;margin:16px 0 0;{FONT}font-size:11px;line-height:1.5;color:#b9b5dc;">Source : Immigration, Réfugiés et Citoyenneté Canada, « Expérience internationale Canada : sélections », France — Jeunes professionnels, page modifiée le 14-12-2026, lue le 14-12-2026.</p>
 </td></tr></table></td></tr>
-
-<!-- PAR SECTEUR -->
-<tr><td class="px" style="text-align:left;padding:30px 26px 0;">
-<p style="text-align:left;margin:0 0 12px;{FONT}font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:{ROSE};">Par secteur</p>
-{secteur('Restauration, hôtellerie et commerce','Vos postes à bas salaire sur l’île de Montréal ou à Laval sont les plus touchés par la pause EIMT en cours. En attendant qu’elle se lève, le bassin Jeunes professionnels qui vient de rouvrir reste une voie active pour préparer vos embauches de 2027 : parlons-en.')}
-</td></tr>
 
 {section(2,'À connaître','Une hausse des tarifs du ministère de l’Immigration au 1<sup>er</sup> janvier',
  p('Le ministère de l’Immigration et de l’Intégration du Québec augmente ses tarifs de 3,15 % à compter du 1<sup>er</sup> janvier 2027, pour suivre la hausse du coût de la vie. Un exemple donné par le ministère : les frais d’évaluation comparative des études effectuées hors du Québec passent de 141 $ à 192 $.')+
  tarifs+
- callout('Une démarche à déposer auprès du ministère ? C’est le moment d’y penser : les tarifs 2027 s’appliquent dès le 1<sup>er</sup> janvier.')+
+ callout('Un dossier à déposer en immigration ? C’est le moment d’y penser : les tarifs 2027 s’appliquent dès le 1<sup>er</sup> janvier.')+
  source('Québec, communiqué « Majoration des droits exigibles pour les services du ministère de l’Immigration et de l’Intégration (MII) », publié le 21-12-2026, lu le 23-12-2026.'))}
 
 {section(3,'À surveiller','EIMT à bas salaire : Montréal et Laval restent en pause jusqu’au 31 décembre',
@@ -120,6 +111,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 {section(4,'À surveiller','Permis fermés au Québec : une mesure qui protège vos employés expire le 31 décembre',
  p('Une mesure fédérale permet, sous certaines conditions, à des travailleurs à permis fermé déjà invités à une sélection permanente au Québec de continuer à travailler pendant que leur dossier avance. Cette mesure expire le 31 décembre 2026.')+
  p('Québec a demandé à Ottawa de la prolonger et de l’élargir à d’autres candidats, mais rien n’est confirmé à ce jour.')+
+ p('<strong>Concrètement, certains de vos employés pourraient se retrouver en interdiction de travailler.</strong>')+
  callout('L’un de vos employés est dans cette situation ? Dites-le-nous rapidement, avant les Fêtes plutôt qu’après : nous regardons son dossier pendant qu’il en est encore temps.')+
  source('Immigration, Réfugiés et Citoyenneté Canada, politique publique temporaire « work-permits-qc-pr-2026-2 », datée du 05-06-2026 ; ministère de l’Immigration et de l’Intégration du Québec, communiqué du 15-12-2026 ; lus le 21-12-2026.'))}
 
@@ -153,20 +145,21 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 </td></tr></table>
 </td></tr>
 
+<!-- ON RECRUTE -->
+<tr><td class="px" style="text-align:left;padding:24px 26px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="text-align:left;background:{LILAS};border-radius:14px;padding:24px 26px;">
+<p style="text-align:left;margin:0 0 6px;{FONT}font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:{ROSE};">Chez Workin</p>
+<p style="text-align:left;margin:0 0 10px;{FONT}font-size:20px;line-height:1.3;font-weight:700;color:{NAVY};">L’équipe Workin s’agrandit</p>
+<p style="text-align:left;margin:0 0 16px;{FONT}font-size:14.5px;line-height:1.6;color:{TXT};">Nous recrutons des passionnés et des experts en immigration pour nous rejoindre en 2027. Vous connaissez la bonne personne ? Parlez-lui de nous.</p>
+{button('Voir nos offres','https://careers.marvins.ai/workin-group/jobs')}
+</td></tr></table>
+</td></tr>
+
 <!-- SIGNATURE -->
 <tr><td class="px" style="text-align:left;padding:24px 26px 30px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:1px solid #e3e0f2;"><tr><td style="text-align:left;padding-top:22px;">
 {p('Une question sur l’un de vos dossiers ou sur un recrutement à venir ? Nous restons à votre disposition par courriel.')}
-{p('Toute l’équipe du Pôle Immigration vous souhaite de très belles Fêtes de fin d’année.','margin-bottom:16px;')}
-<table role="presentation" cellpadding="0" cellspacing="0"><tr>
-<td valign="top" style="padding-right:14px;"><img src="{IMG}/eric-saie-rond-petit.png" width="56" height="56" alt="" style="display:block;width:56px;height:56px;border:0;"></td>
-<td valign="top">
-<p style="text-align:left;margin:0;{FONT}font-size:15px;font-weight:700;color:{NAVY};">Eric Saie</p>
-<p style="text-align:left;margin:0;{FONT}font-size:13px;line-height:1.5;color:{TXT};">Responsable du Pôle Immigration — CRIC #R533143 · CIIQ #11929<br>
-<a href="tel:+15149450070" style="color:{TXT};text-decoration:none;">+1 514 945-0070</a> · <a href="mailto:eric%40workin-group.com" style="color:{NAVY};">eric&#64;workin-group.com</a><br>
-Montréal, Canada et Lille, France · <a href="https://workin-group.com/" style="color:{ROSE};font-weight:600;">workin-group.com</a></p>
-</td></tr></table>
-
+{p('Toute l’équipe du Pôle Immigration vous souhaite de très belles Fêtes de fin d’année.','margin-bottom:0;')}
 <p style="text-align:center;margin:26px 0 0;{FONT}font-size:18px;font-style:italic;font-weight:600;color:{ROSE};">Notre engagement, Votre succès</p>
 
 </td></tr></table></td></tr>
