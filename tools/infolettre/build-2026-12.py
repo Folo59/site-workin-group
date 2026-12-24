@@ -66,7 +66,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 </td></tr></table>
 </div></div>
 <div style="height:20px;line-height:20px;font-size:0;border-top:1px solid #443e7e;margin-top:14px;">&nbsp;</div>
-<p style="text-align:left;margin:0 0 6px;{FONT}font-size:22px;line-height:1.25;font-weight:700;color:#ffffff;">L’actualité Workin et d’immigration décembre 2026</p>
+<p style="text-align:left;margin:0 0 6px;{FONT}font-size:18px;line-height:1.3;font-weight:700;color:#ffffff;">L’actualité Workin et d’immigration décembre 2026</p>
 
 <div style="height:16px;line-height:16px;font-size:0;">&nbsp;</div>
 <div style="font-size:0;line-height:0;text-align:left;"><div style="display:inline-block;vertical-align:top;margin:0 8px 8px 0;"><table role="presentation" width="116" cellpadding="0" cellspacing="0" style="width:116px;"><tr><td align="center" style="text-align:center;background:{ROSE};border-radius:20px;padding:7px 0;{FONT}font-size:10.5px;letter-spacing:1px;font-weight:700;line-height:1.3;color:#ffffff;white-space:nowrap;">DÉCEMBRE 2026</td></tr></table></div><div style="display:inline-block;vertical-align:top;margin:0 8px 8px 0;"><table role="presentation" width="172" cellpadding="0" cellspacing="0" style="width:172px;"><tr><td align="center" style="text-align:center;border:1px solid #ffffff;border-radius:20px;padding:6px 0;{FONT}font-size:10.5px;letter-spacing:.3px;font-weight:600;line-height:1.3;color:#ffffff;white-space:nowrap;">CRIC R533143 · CIIQ 11929</td></tr></table></div></div>
@@ -136,7 +136,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 <!-- VŒUX 2027 -->
 <tr><td class="px" style="text-align:left;padding:30px 26px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-radius:14px;overflow:hidden;background:{NAVY};"><tr><td style="padding:0;font-size:0;line-height:0;">
-<img src="{IMG}/voeux-2027.jpg" width="548" alt="Les montagnes de Charlevoix, au Québec" style="display:block;width:100%;max-width:548px;height:auto;border:0;">
+<img src="{IMG}/voeux-2027-equipe.jpg" width="600" alt="Une équipe qui célèbre au bureau" style="display:block;width:100%;height:auto;border:0;">
 </td></tr><tr><td style="text-align:center;padding:26px 26px 28px;">
 <p style="text-align:center;margin:0 0 6px;{FONT}font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:{ROSE};">Meilleurs vœux</p>
 <p style="text-align:center;margin:0 0 10px;{FONT}font-size:54px;line-height:1;font-weight:700;letter-spacing:-1px;color:#ffffff;">202<span style="color:{ROSE};">7</span></p>
