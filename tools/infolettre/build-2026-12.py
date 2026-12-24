@@ -112,7 +112,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
  p('Une mesure fédérale permet, sous certaines conditions, à des travailleurs à permis fermé déjà invités à une sélection permanente au Québec de continuer à travailler pendant que leur dossier avance. Cette mesure expire le 31 décembre 2026.')+
  p('Québec a demandé à Ottawa de la prolonger et de l’élargir à d’autres candidats, mais rien n’est confirmé à ce jour.')+
  p('<strong>Concrètement, certains de vos employés pourraient se retrouver en interdiction de travailler.</strong>')+
- callout('L’un de vos employés est dans cette situation ? Dites-le-nous rapidement, avant les Fêtes plutôt qu’après : nous regardons son dossier pendant qu’il en est encore temps.')+
+ callout('L’un de vos employés est dans cette situation ? Dites-le-nous avant le 31 décembre : nous regardons son dossier pendant qu’il en est encore temps.')+
  source('Immigration, Réfugiés et Citoyenneté Canada, politique publique temporaire « work-permits-qc-pr-2026-2 », datée du 05-06-2026 ; ministère de l’Immigration et de l’Intégration du Québec, communiqué du 15-12-2026 ; lus le 21-12-2026.'))}
 
 {section(5,'À connaître','Programme de l’expérience québécoise : pas de nouvelle période de dépôt',
