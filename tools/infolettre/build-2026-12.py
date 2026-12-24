@@ -151,14 +151,29 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 <p style="text-align:left;margin:0 0 6px;{FONT}font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:{ROSE};">Chez Workin</p>
 <p style="text-align:left;margin:0 0 10px;{FONT}font-size:20px;line-height:1.3;font-weight:700;color:{NAVY};">L’équipe Workin s’agrandit</p>
 <p style="text-align:left;margin:0 0 16px;{FONT}font-size:14.5px;line-height:1.6;color:{TXT};">Nous recrutons des passionnés et des experts en immigration pour nous rejoindre en 2027. Vous connaissez la bonne personne ? Parlez-lui de nous.</p>
-{button('Voir nos offres','https://careers.marvins.ai/workin-group/jobs')}
+{button('Contactez Loïc par mail','mailto:loic%40workin-group.com?subject=Rejoindre%20l%27%C3%A9quipe%20Workin')}
 </td></tr></table>
 </td></tr>
 
 <!-- SIGNATURE -->
 <tr><td class="px" style="text-align:left;padding:24px 26px 30px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:1px solid #e3e0f2;"><tr><td style="text-align:left;padding-top:22px;">
-{p('Une question sur l’un de vos dossiers ou sur un recrutement à venir ? Nous restons à votre disposition par courriel.','margin-bottom:0;')}
+{p('Une question sur l’un de vos dossiers ou sur un recrutement à venir ? Nous restons à votre disposition par courriel.','margin-bottom:20px;')}
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 18px;"><tr>
+<td valign="top" style="padding-right:14px;"><img src="{IMG}/eric-saie-rond-petit.png" width="56" height="56" alt="Eric Saie" style="display:block;width:56px;height:56px;border:0;"></td>
+<td valign="top">
+<p style="text-align:left;margin:0;{FONT}font-size:15px;font-weight:700;color:{NAVY};">Eric Saie</p>
+<p style="text-align:left;margin:0;{FONT}font-size:13px;line-height:1.5;color:{TXT};">Responsable du Pôle Immigration — CRIC #R533143 · CIIQ #11929<br>
+<a href="tel:+15149450070" style="color:{TXT};text-decoration:none;">+1 514 945-0070</a> · <a href="mailto:eric%40workin-group.com" style="color:{NAVY};">eric&#64;workin-group.com</a></p>
+</td></tr></table>
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 18px;"><tr>
+<td valign="top" style="padding-right:14px;"><img src="{IMG}/loic-rond-petit.png" width="56" height="56" alt="Loïc Spyckerelle" style="display:block;width:56px;height:56px;border:0;"></td>
+<td valign="top">
+<p style="text-align:left;margin:0;{FONT}font-size:15px;font-weight:700;color:{NAVY};">Loïc Spyckerelle</p>
+<p style="text-align:left;margin:0;{FONT}font-size:13px;line-height:1.5;color:{TXT};">Fondateur de Workin Group<br>
+<a href="mailto:loic%40workin-group.com" style="color:{NAVY};">loic&#64;workin-group.com</a></p>
+</td></tr></table>
+<p style="text-align:left;margin:0;{FONT}font-size:13px;line-height:1.5;color:{TXT};">Montréal, Canada et Lille, France · <a href="https://workin-group.com/" style="color:{ROSE};font-weight:600;">workin-group.com</a></p>
 <p style="text-align:center;margin:26px 0 0;{FONT}font-size:18px;font-style:italic;font-weight:600;color:{ROSE};">Notre engagement, Votre succès</p>
 
 </td></tr></table></td></tr>
