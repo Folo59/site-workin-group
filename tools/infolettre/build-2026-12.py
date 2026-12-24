@@ -37,7 +37,7 @@ conseils=[
 ref=''.join(f'<tr><td valign="top" width="42" style="width:42px;padding:0 0 14px;"><img src="{IMG}/etape-{i}.png" width="28" height="28" alt="{i}" style="display:block;width:28px;height:28px;border:0;"></td><td style="text-align:left;padding:3px 0 14px;{FONT}font-size:15px;line-height:1.6;color:{TXT};"><strong style="color:{NAVY};">{a}</strong> {b}</td></tr>' for i,(a,b) in enumerate(conseils,1))
 
 body=f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="x-apple-disable-message-reformatting">
-<title>L’actualité Workin et d’immigration · Décembre 2026</title>
+<title>L’actu Workin et immigration · Décembre 2026</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
@@ -66,7 +66,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 </td></tr></table>
 </div></div>
 <div style="height:20px;line-height:20px;font-size:0;border-top:1px solid #443e7e;margin-top:14px;">&nbsp;</div>
-<p style="text-align:left;margin:0 0 6px;{FONT}font-size:18px;line-height:1.3;font-weight:700;color:#ffffff;">L’actualité Workin et d’immigration décembre 2026</p>
+<p style="text-align:left;margin:0 0 6px;{FONT}font-size:18px;line-height:1.3;font-weight:700;color:#ffffff;">L’actu Workin et immigration · Décembre 2026</p>
 
 <div style="height:16px;line-height:16px;font-size:0;">&nbsp;</div>
 <div style="font-size:0;line-height:0;text-align:left;"><div style="display:inline-block;vertical-align:top;margin:0 8px 8px 0;"><table role="presentation" width="116" cellpadding="0" cellspacing="0" style="width:116px;"><tr><td align="center" style="text-align:center;background:{ROSE};border-radius:20px;padding:7px 0;{FONT}font-size:10.5px;letter-spacing:1px;font-weight:700;line-height:1.3;color:#ffffff;white-space:nowrap;">DÉCEMBRE 2026</td></tr></table></div><div style="display:inline-block;vertical-align:top;margin:0 8px 8px 0;"><table role="presentation" width="172" cellpadding="0" cellspacing="0" style="width:172px;"><tr><td align="center" style="text-align:center;border:1px solid #ffffff;border-radius:20px;padding:6px 0;{FONT}font-size:10.5px;letter-spacing:.3px;font-weight:600;line-height:1.3;color:#ffffff;white-space:nowrap;">CRIC R533143 · CIIQ 11929</td></tr></table></div></div>
