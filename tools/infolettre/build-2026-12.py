@@ -158,8 +158,7 @@ body{{margin:0;padding:0;background:#eeecf6;}} a{{color:{NAVY};}}
 <!-- SIGNATURE -->
 <tr><td class="px" style="text-align:left;padding:24px 26px 30px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:1px solid #e3e0f2;"><tr><td style="text-align:left;padding-top:22px;">
-{p('Une question sur l’un de vos dossiers ou sur un recrutement à venir ? Nous restons à votre disposition par courriel.')}
-{p('Toute l’équipe du Pôle Immigration vous souhaite de très belles Fêtes de fin d’année.','margin-bottom:0;')}
+{p('Une question sur l’un de vos dossiers ou sur un recrutement à venir ? Nous restons à votre disposition par courriel.','margin-bottom:0;')}
 <p style="text-align:center;margin:26px 0 0;{FONT}font-size:18px;font-style:italic;font-weight:600;color:{ROSE};">Notre engagement, Votre succès</p>
 
 </td></tr></table></td></tr>
