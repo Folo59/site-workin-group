@@ -2,22 +2,22 @@
 # n | fichier (sous https://workin-group.com/assets/social/reels/) | type | intervenants (couverture) | question clé | durée | à vérifier avant publication
 
 01 | 01-01-leua-best-of.mp4 | témoignage | Témoignage de Leua · Cuisinière au Québec | Partir travailler au Québec avec Workin, ça donne quoi ? | 50 s | -
-02 | 09-01-victor-hiver.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | Le froid : faut-il s'équiper avant de partir ? | 62 s | -
+02 | 09-01-victor-hiver.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | Le froid : faut-il s'équiper avant de partir ? | 31 s | Le dernier point de la liste passe sous la pastille de l’intervenant (texte en partie caché) : à remonter avant publication
 03 | 02-02-justine-accompagnement-workin.mp4 | avis sur Workin | Témoignage de Justine · Opticienne au Québec | L’accompagnement Workin, c’était comment ? | 55 s | -
 04 | 03-04-justine-premieres-semaines.mp4 | témoignage | Témoignage de Justine · Opticienne au Québec | Les premières semaines au Québec, c’est comment ? | 70 s | -
 05 | 09-02-lucas-hiver.mp4 | témoignage | Témoignage de Lucas · Chef d’équipe paysagiste au Québec | L’hiver québécois, ça fait peur ? | 33 s | -
 06 | 01-03-lolita-best-of.mp4 | témoignage | Témoignage de Lolita · Opticienne au Québec | Opticienne partie au Québec : elle raconte | 58 s | -
 07 | 04-01-leua-trois-mois-avant-le-depart.mp4 | témoignage | Témoignage de Leua · Cuisinière au Québec | Combien de temps entre l'entretien et le départ ? | 35 s | -
 08 | 02-01-leua-workin-ma-aidee.mp4 | avis sur Workin | Témoignage de Leua · Cuisinière au Québec | Est-ce que passer par Workin t'a aidée ? | 30 s | -
-09 | 06-01-victor-nas-ou-l-obtenir.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | Ton NAS : où et comment l'obtenir ? | 49 s | -
+09 | 06-01-victor-nas-ou-l-obtenir.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | Ton NAS : où et comment l'obtenir ? | 31 s | -
 10 | 03-09-lucas-se-faire-des-amis.mp4 | témoignage | Témoignage de Lucas · Chef d’équipe paysagiste au Québec | Se faire des amis au Québec quand on travaille ? | 49 s | -
 11 | 05-04-jules-claire-arrivee-immigration.mp4 | conseil | Préparation au départ de Jules · Gestionnaire de cuisine, en route pour Montréal | Arrivée à Montréal : comment ça se passe à l’immigration ? | 32 s | -
 12 | 02-04-lolita-tu-recommanderais.mp4 | avis sur Workin | Témoignage de Lolita · Opticienne au Québec | Tu recommanderais de partir avec Workin ? | 44 s | -
 13 | 01-02-justine-best-of.mp4 | témoignage | Témoignage de Justine · Opticienne au Québec | Opticienne partie au Québec : elle raconte | 32 s | -
-14 | 04-06-victor-prises.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | Les prises électriques au Canada, c'est pareil ? | 53 s | -
-15 | 07-02-romain-faire-meubler.mp4 | conseil | Préparation au départ de Romain · En route pour le Québec | Logement vide à l’arrivée ? | 38 s | -
+14 | 04-06-victor-prises.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | Les prises électriques au Canada, c'est pareil ? | 30 s | -
+15 | 07-02-romain-faire-meubler.mp4 | conseil | Préparation au départ de Romain · En route pour le Québec | Logement vide à l’arrivée ? | 34 s | -
 16 | 03-01-leua-pourquoi-partir.mp4 | témoignage | Témoignage de Leua · Cuisinière au Québec | Qu'est-ce qui t'a poussée à partir au Canada ? | 18 s | -
-17 | 06-03-victor-ramq.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | La RAMQ : comment éviter les 3 mois de carence ? | 29 s | -
+17 | 06-03-victor-ramq.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | La RAMQ : comment éviter les 3 mois de carence ? | 29 s | Le dernier point de la liste passe sous la pastille de l’intervenant (texte en partie caché) : à remonter avant publication
 18 | 02-05-lucas-accompagnement-workin.mp4 | avis sur Workin | Témoignage de Lucas · Chef d’équipe paysagiste au Québec | L’accompagnement Workin, ça aide vraiment ? | 42 s | -
 19 | 01-04-lucas-best-of.mp4 | témoignage | Témoignage de Lucas · Chef d’équipe paysagiste au Québec | Parti travailler au Québec : il raconte | 56 s | -
 20 | 04-09-bruno-claire-delai-biometrie.mp4 | conseil | Préparation au départ de Bruno · En route pour le Québec | Biométrie faite : combien de temps avant le départ ? | 21 s | -
@@ -34,16 +34,16 @@
 31 | 10-01-justine-permis-2-ans-et-apres.mp4 | témoignage | Témoignage de Justine · Opticienne au Québec | Permis de 2 ans : quand préparer la suite ? | 58 s | -
 32 | 03-02-leua-installation-sur-place.mp4 | témoignage | Témoignage de Leua · Cuisinière au Québec | Une fois sur place, comment ça se passe ? | 31 s | -
 33 | 05-06-romain-arrivee-aeroport.mp4 | conseil | Préparation au départ de Romain · En route pour le Québec | Qui vient te chercher à l’aéroport ? | 28 s | -
-34 | 06-04-jules-claire-ordre-des-demarches.mp4 | conseil | Préparation au départ de Jules · Gestionnaire de cuisine, en route pour Montréal | NAS, RAMQ, banque : dans quel ordre ? | 37 s | -
+34 | 06-04-jules-claire-ordre-des-demarches.mp4 | conseil | Préparation au départ de Jules · Gestionnaire de cuisine, en route pour Montréal | NAS, RAMQ, banque : dans quel ordre ? | 37 s | Le dernier point de la liste passe sous la pastille de l’intervenant (texte en partie caché) : à remonter avant publication
 35 | 02-06-catherine-accompagnement-workin-sms.mp4 | avis sur Workin | Témoignage de Catherine · Opticienne au Québec | L’accompagnement Workin, c’était comment ? | 20 s | Prénom affiché : OK pour Catherine ?
 36 | 03-07-lolita-rester-au-quebec.mp4 | témoignage | Témoignage de Lolita · Opticienne au Québec | Et sur le long terme, tu te vois au Québec ? | 34 s | -
 37 | 04-08-christelle-claire-logement-avant-permis.mp4 | conseil | Préparation au départ de Christelle · Opticienne, en route pour le Québec | Faut-il chercher son logement avant d’avoir son permis ? | 20 s | -
 38 | 08-04-bruno-marine-courtier-pret.mp4 | conseil | Préparation au départ de Bruno · En route pour le Québec | Acheter au Québec : pourquoi passer par un courtier en prêt ? | 37 s | -
 39 | 03-03-leua-a-ceux-qui-hesitent.mp4 | témoignage | Témoignage de Leua · Cuisinière au Québec | Que dirais-tu à quelqu'un qui hésite à partir ? | 49 s | -
 40 | 04-03-romain-recap-depart.mp4 | conseil | Préparation au départ de Romain · En route pour le Québec | Avant le départ : les 3 étapes à ne pas rater | 29 s | -
-41 | 05-07-victor-reste-pas-seul.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | Et si j'ai un problème en arrivant ? | 24 s | -
+41 | 05-07-victor-reste-pas-seul.mp4 | conseil | Préparation au départ de Victor · Serveur, en route pour le Québec | Et si j'ai un problème en arrivant ? | 24 s | Le dernier point de la liste passe sous la pastille de l’intervenant (texte en partie caché) : à remonter avant publication
 42 | 10-03-lucas-rester-apres-le-permis.mp4 | témoignage | Témoignage de Lucas · Chef d’équipe paysagiste au Québec | Rester au Québec après son permis : quand s’en occuper ? | 44 s | -
-43 | 06-07-loic-ramq-attestation-ameli.mp4 | conseil | Le conseil de Loïc · Fondateur de Workin Group | RAMQ : l’astuce de l’attestation Ameli | 29 s | Faire valider par Eric (formulaire SE 401-Q-104 ?)
+43 | 06-07-loic-ramq-attestation-ameli.mp4 | conseil | Le conseil de Loïc · Fondateur de Workin Group | RAMQ : l’astuce de l’attestation Ameli | 29 s | Faire valider par Eric (formulaire SE 401-Q-104 ?) ; Le dernier point de la liste passe sous la pastille de l’intervenant (texte en partie caché) : à remonter avant publication
 44 | 04-11-justine-equivalence-opticien.mp4 | témoignage | Témoignage de Justine · Opticienne au Québec | Opticienne : et l’équivalence au Québec ? | 46 s | -
 45 | 08-05-bruno-marine-frais-notaire.mp4 | conseil | Préparation au départ de Bruno · En route pour le Québec | Acheter au Québec, c'est intéressant ? | 28 s | Taxe de bienvenue : vérifier "frais très faibles"
 46 | 11-01-ricardo-integration.mp4 | témoignage | Témoignage de Ricardo · Installé au Québec depuis un an | Un an au Québec : l’intégration, ça s’est passé comment ? | 33 s | Accord de diffusion de Ricardo à confirmer (vers 11 min 56 de l'échange) ; métier de Ricardo à préciser
@@ -52,7 +52,7 @@
 49 | 11-04-fatima-accompagnement-workin.mp4 | avis sur Workin | Préparation au départ de Fatima · En route pour le Québec | Préparer son départ avec Workin : c’était comment ? | 22 s | -
 50 | 11-05-fatima-veille-du-depart.mp4 | témoignage | Préparation au départ de Fatima · En route pour le Québec | À la veille du départ : on a peur ? | 35 s | -
 51 | 11-06-karim-suivi-avant-depart-sms.mp4 | avis sur Workin | Préparation au départ de Karim · En route pour le Québec | Un suivi régulier avant le départ, ça aide ? | 24 s | Accord de diffusion de Karim à confirmer
-52 | 11-07-claire-fatima-premieres-demarches.mp4 | conseil | Préparation au départ de Fatima · En route pour le Québec | Arrivée au Québec : les premières choses à faire | 34 s | -
+52 | 11-07-claire-fatima-premieres-demarches.mp4 | conseil | Préparation au départ de Fatima · En route pour le Québec | Arrivée au Québec : les premières choses à faire | 33 s | -
 53 | 11-08-claire-fatima-logement-en-region.mp4 | conseil | Préparation au départ de Fatima · En route pour le Québec | Logement en région : pourquoi c’est plus compliqué ? | 31 s | -
 54 | 11-09-claire-ne-pas-hesiter.mp4 | conseil | Le conseil de Claire · Directrice de l’intégration · Workin | Peur de déranger l’équipe ? Posez vos questions | 26 s | -
 55 | 11-10-ricardo-rester-au-quebec.mp4 | témoignage | Témoignage de Ricardo · Installé au Québec depuis un an | Un an après : envie de rester ? | 28 s | Accord de diffusion de Ricardo à confirmer (vers 11 min 56 de l'échange) ; métier de Ricardo à préciser
@@ -63,7 +63,7 @@
 60 | 12-04-celian-trop-beau-pour-etre-vrai.mp4 | avis sur Workin | Témoignage de Célian · Installé à Sainte-Adèle, au Québec | Partir avec Workin : trop beau pour être vrai ? | 33 s | -
 61 | 12-06-mecanicien-premieres-semaines.mp4 | témoignage | Témoignage d’un mécanicien poids lourd · Installé près de Québec | Mécanicien poids lourd : les premières semaines au garage ? | 55 s | Accord de diffusion du mécanicien à reconfirmer (audio seul, prénom retiré)
 62 | 12-07-samuel-stress-avant-depart.mp4 | témoignage | Préparation au départ de Samuel · En route pour le Québec | À quelques jours du départ : stressé ? | 56 s | Accord de diffusion de Samuel à confirmer (réponse peu audible en fin d’échange)
-63 | 12-08-claire-samuel-documents-a-imprimer.mp4 | conseil | Préparation au départ de Samuel · En route pour le Québec | Avant de partir : quels documents imprimer ? | 32 s | Accord de diffusion de Samuel à confirmer (réponse peu audible en fin d’échange) ; « pas de Wi-Fi au bureau d’immigration » à vérifier ; « Chapka » = attestation d’assurance
+63 | 12-08-claire-samuel-documents-a-imprimer.mp4 | conseil | Préparation au départ de Samuel · En route pour le Québec | Avant de partir : quels documents imprimer ? | 32 s | Accord de diffusion de Samuel à confirmer (réponse peu audible en fin d’échange) ; « pas de Wi-Fi au bureau d’immigration » à vérifier ; « Chapka » = attestation d’assurance ; Le dernier point de la liste passe sous la pastille de l’intervenant (texte en partie caché) : à remonter avant publication
 64 | 12-09-claire-nas-ramq-banque.mp4 | conseil | Le conseil de Claire · Directrice de l’intégration · Workin | NAS, RAMQ, banque : dans quel ordre ? | 26 s | « la RAMQ, tu le fais en ligne » à vérifier
 65 | 12-11-claire-tout-organiser-avant.mp4 | conseil | Le conseil de Claire · Directrice de l’intégration · Workin | Pourquoi tout organiser avant d’arriver ? | 27 s | -
 66 | 12-12-romain-accueil-employeur.mp4 | témoignage | Témoignage de Romain · Mécanicien, installé au Saguenay | Mécanicien au Québec : bien accueilli par l’employeur ? | 35 s | -
@@ -73,7 +73,7 @@
 70 | 12-16-claire-chaque-experience-differente.mp4 | conseil | Le conseil de Claire · Directrice de l’intégration · Workin | Partir au Québec : pourquoi chaque expérience est différente ? | 31 s | -
 71 | 13-01-matteo-temoignage.mp4 | témoignage | Témoignage de Matteo · En restauration, en route pour le Québec | Trouver un job au Canada tout seul : mission impossible ? | 164 s | Accord de diffusion de Matteo à confirmer ; orthographe « Matteo » à confirmer ; destination Québec à confirmer ; format citations sur fond paysage, plus de 60 s (story à partager depuis l'appli)
 72 | 14-00-lucas-preparation-depart.mp4 | témoignage | Préparation au départ de Lucas · En route pour le Québec | Partir au Québec : comment Lucas s’est préparé ? | 90 s | Prénom : un autre Lucas (paysagiste) est déjà dans la rotation, « Lucas M. » ? ; plus de 60 s (story à partager depuis l'appli)
-73 | 14-06-claire-lucas-permis-de-travail-arrivee.mp4 | conseil | Préparation au départ de Lucas · En route pour le Québec | Ton permis de travail : comment ça marche à l’arrivée ? | 37 s | « dans un cas sur cinq, il y a des erreurs sur les noms » (Lucas) : chiffre à vérifier ; « 5 jours après l’arrivée » (Claire) : délai indicatif
+73 | 14-06-claire-lucas-permis-de-travail-arrivee.mp4 | conseil | Préparation au départ de Lucas · En route pour le Québec | Ton permis de travail : comment ça marche à l’arrivée ? | 37 s | « dans un cas sur cinq, il y a des erreurs sur les noms » (Lucas) : chiffre à vérifier ; « 5 jours après l’arrivée » (Claire) : délai indicatif ; Le dernier point de la liste passe sous la pastille de l’intervenant (texte en partie caché) : à remonter avant publication
 74 | 16-01-romain-morceaux-viande.mp4 | témoignage | Témoignage de Romain · Boucher, installé au Québec | Boucher au Québec : les mêmes morceaux qu’en France ? | 29 s | Nouveau Reel (v2 du 24/12) : intitulé et rôle de l’intervenant à confirmer
 75 | 16-05-romain-renouveler-permis.mp4 | conseil | Le conseil de Claire · Directrice de l’intégration · Workin | Tu veux rester au Canada après ton permis ? Ne t’y prends pas trop tard | 35 s | -
 76 | 15-01-florian-logement-non-meuble.mp4 | conseil | Le conseil de Claire · Directrice de l’intégration · Workin | Au Québec, l’appart meublé, oublie. Fais plutôt ça | 37 s | -
