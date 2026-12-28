@@ -105,3 +105,7 @@ https://videos.pexels.com/video-files/39995341/17066111_2560_1440_24fps.mp4 asse
 https://assets.mixkit.co/videos/47292/47292-1080.mp4 assets/social/src/dossier/v-soud1.mp4
 https://assets.mixkit.co/videos/21039/21039-1080.mp4 assets/social/src/dossier/v-soud2.mp4
 https://assets.mixkit.co/videos/4125/4125-1080.mp4 assets/social/src/dossier/v-soud3.mp4
+https://assets.mixkit.co/videos/47292/47292-720.mp4 assets/social/src/dossier/v-soud1.mp4
+https://assets.mixkit.co/videos/21039/21039-720.mp4 assets/social/src/dossier/v-soud2.mp4
+https://assets.mixkit.co/videos/39526/39526-720.mp4 assets/social/src/dossier/v-soud4.mp4
+https://assets.mixkit.co/videos/47294/47294-720.mp4 assets/social/src/dossier/v-soud5.mp4
