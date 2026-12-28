@@ -95,3 +95,13 @@ https://images.unsplash.com/photo-1668140736531-d23950307b3c?auto=format&fit=cro
 https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1600&q=85 assets/social/src/dossier/sd3.jpg
 https://videos.pexels.com/video-files/6603329/6603329-uhd_2560_1440_25fps.mp4 assets/social/src/dossier/v-pizza1.mp4
 https://assets.mixkit.co/videos/42469/42469-720.mp4 assets/social/src/dossier/v-pizza2.mp4
+https://videos.pexels.com/video-files/8469678/8469678-uhd_2560_1440_25fps.mp4 assets/social/src/dossier/v-peint1.mp4
+https://videos.pexels.com/video-files/4287377/4287377-hd_1920_1080_24fps.mp4 assets/social/src/dossier/v-peint2.mp4
+https://videos.pexels.com/video-files/39733709/16944308_1440_2560_60fps.mp4 assets/social/src/dossier/v-carr1.mp4
+https://videos.pexels.com/video-files/41120488/17606493_1440_2560_24fps.mp4 assets/social/src/dossier/v-carr2.mp4
+https://videos.pexels.com/video-files/4822549/4822549-uhd_2560_1440_30fps.mp4 assets/social/src/dossier/v-polish.mp4
+https://videos.pexels.com/video-files/33325059/14190671_1920_1080_30fps.mp4 assets/social/src/dossier/v-velo.mp4
+https://videos.pexels.com/video-files/39995341/17066111_2560_1440_24fps.mp4 assets/social/src/dossier/v-opt.mp4
+https://assets.mixkit.co/videos/47292/47292-1080.mp4 assets/social/src/dossier/v-soud1.mp4
+https://assets.mixkit.co/videos/21039/21039-1080.mp4 assets/social/src/dossier/v-soud2.mp4
+https://assets.mixkit.co/videos/4125/4125-1080.mp4 assets/social/src/dossier/v-soud3.mp4
