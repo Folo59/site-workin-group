@@ -109,3 +109,13 @@ https://assets.mixkit.co/videos/47292/47292-720.mp4 assets/social/src/dossier/v-
 https://assets.mixkit.co/videos/21039/21039-720.mp4 assets/social/src/dossier/v-soud2.mp4
 https://assets.mixkit.co/videos/39526/39526-720.mp4 assets/social/src/dossier/v-soud4.mp4
 https://assets.mixkit.co/videos/47294/47294-720.mp4 assets/social/src/dossier/v-soud5.mp4
+https://assets.mixkit.co/videos/3323/3323-720.mp4 assets/social/src/dossier/w-snowcity.mp4
+https://assets.mixkit.co/videos/3352/3352-720.mp4 assets/social/src/dossier/w-snowforest.mp4
+https://assets.mixkit.co/videos/3317/3317-720.mp4 assets/social/src/dossier/w-snowroad.mp4
+https://assets.mixkit.co/videos/17746/17746-720.mp4 assets/social/src/dossier/a-autumn.mp4
+https://assets.mixkit.co/videos/9598/9598-720.mp4 assets/social/src/dossier/a-lake.mp4
+https://assets.mixkit.co/videos/7903/7903-720.mp4 assets/social/src/dossier/l-lighthouse.mp4
+https://assets.mixkit.co/videos/39423/39423-720.mp4 assets/social/src/dossier/l-lighthouse2.mp4
+https://assets.mixkit.co/videos/44319/44319-720.mp4 assets/social/src/dossier/b-mtb.mp4
+https://videos.pexels.com/video-files/17321571/17321571-uhd_2560_1440_30fps.mp4 assets/social/src/dossier/q-quebec.mp4
+https://videos.pexels.com/video-files/34776472/14743431_2560_1440_30fps.mp4 assets/social/src/dossier/q-oldtown.mp4
