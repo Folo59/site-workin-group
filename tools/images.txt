@@ -48,3 +48,6 @@ https://images.unsplash.com/photo-1646082192921-272df4780996?auto=format&fit=cro
 https://images.unsplash.com/photo-1713946598698-0fe798465d4f?auto=format&fit=crop&w=1600&q=85 assets/social/src/bassin-b.jpg
 https://images.unsplash.com/photo-1698664683348-f9f35b809821?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur.jpg
 https://images.unsplash.com/photo-1758876201660-103984519266?auto=format&fit=crop&w=1600&q=85 assets/social/src/premiere-paie.jpg
+https://images.unsplash.com/photo-1780319232447-4075b592098a?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-a.jpg
+https://images.unsplash.com/photo-1767785990437-dfe1fe516fe8?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-b.jpg
+https://images.unsplash.com/photo-1776142519748-2b897acaecd7?auto=format&fit=crop&w=1600&q=85 assets/social/src/bas-salaire-c.jpg
