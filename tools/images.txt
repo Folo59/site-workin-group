@@ -48,10 +48,4 @@ https://images.unsplash.com/photo-1646082192921-272df4780996?auto=format&fit=cro
 https://images.unsplash.com/photo-1713946598698-0fe798465d4f?auto=format&fit=crop&w=1600&q=85 assets/social/src/bassin-b.jpg
 https://images.unsplash.com/photo-1698664683348-f9f35b809821?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur.jpg
 https://images.unsplash.com/photo-1758876201660-103984519266?auto=format&fit=crop&w=1600&q=85 assets/social/src/premiere-paie.jpg
-https://images.unsplash.com/photo-1676531356064-0a527118baf4?auto=format&fit=crop&w=1600&q=85 assets/social/src/mecanicien-velo.jpg
-https://images.unsplash.com/photo-1676531443468-0e2b5a57e48f?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-cand1.jpg
-https://images.unsplash.com/photo-1678094583761-acfed21a8ad7?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-cand2.jpg
-https://images.unsplash.com/photo-1675798227643-da319f8ee8f7?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-cand3.jpg
-https://images.unsplash.com/photo-1675798226758-a2e241b376fb?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-cand4.jpg
-https://images.unsplash.com/photo-1678094612913-10a77acfeb19?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-cand5.jpg
-https://images.unsplash.com/photo-1605271864611-58dd08d10547?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-cand6.jpg
+https://images.unsplash.com/photo-1676531443468-0e2b5a57e48f?auto=format&fit=crop&w=1600&q=85 assets/social/src/mecanicien-velo.jpg
