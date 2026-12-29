@@ -49,3 +49,6 @@ https://images.unsplash.com/photo-1713946598698-0fe798465d4f?auto=format&fit=cro
 https://images.unsplash.com/photo-1698664683348-f9f35b809821?auto=format&fit=crop&w=1600&q=85 assets/social/src/soudeur.jpg
 https://images.unsplash.com/photo-1758876201660-103984519266?auto=format&fit=crop&w=1600&q=85 assets/social/src/premiere-paie.jpg
 https://images.unsplash.com/photo-1676531443468-0e2b5a57e48f?auto=format&fit=crop&w=1600&q=85 assets/social/src/mecanicien-velo.jpg
+https://images.unsplash.com/photo-1673870861138-3d7b92d8b619?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-c1.jpg
+https://images.unsplash.com/photo-1607109181641-74f8e7f4eb11?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-c2.jpg
+https://images.unsplash.com/photo-1684334376716-779c2cf01e04?auto=format&fit=crop&w=1600&q=85 assets/social/src/velo-c3.jpg
