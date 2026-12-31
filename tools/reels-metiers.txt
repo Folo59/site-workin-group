@@ -1,5 +1,6 @@
 # Reels « métiers et conseils » présentés par Loïc (fondateur). Un par semaine, dans l'ordre de ce fichier.
 # Vidéos : https://workin-group.com/assets/social/reels/<fichier>  · Couvertures 1080×1350 : https://workin-group.com/assets/social/reels/covers/<même nom>.jpg
+# Miniatures verticales 1080×1920 (cover_url Instagram) : https://workin-group.com/assets/social/reels/covers-9x16/<même nom>.jpg
 # Format : n | fichier | type | titre (couverture) | durée | métier à chercher dans Marvin (« - » = page carrière générale) | ce que dit la vidéo (relevé des sous-titres, ne rien ajouter) | à vérifier / ne pas reprendre
 # Toutes les vidéos durent plus de 60 s : pas de story Instagram automatique.
 
